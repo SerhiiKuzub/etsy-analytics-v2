@@ -1,0 +1,13 @@
+# Секрети
+.env
+.env.*
+!.env.example
+*.save
+*.bak
+*~
+data/
+secrets/
+*.db
+__pycache__/
+.venv/
+
