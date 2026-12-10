@@ -17,7 +17,10 @@ SELECT
     i.*,
     c.commissions * i.item_revenue
         / NULLIF(sum(i.item_revenue) OVER (PARTITION BY i.shop_id, i.receipt_id), 0)
-        AS item_commission
+        AS item_commission,
+    c.offsite_ads_commissions * i.item_revenue
+        / NULLIF(sum(i.item_revenue) OVER (PARTITION BY i.shop_id, i.receipt_id), 0)
+        AS item_offsite_ads_commission
 FROM items AS i
 JOIN marts.order_commissions AS c
     ON c.shop_id = i.shop_id AND c.receipt_id = i.receipt_id;
