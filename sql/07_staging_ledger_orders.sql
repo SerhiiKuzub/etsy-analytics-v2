@@ -20,7 +20,12 @@ SELECT d.shop_id, d.entry_id, d.ledger_type, d.amount, d.created_at,
            WHEN d.category   <> 'vat_on_fee' THEN d.category
            WHEN par.category <> 'vat_on_fee' THEN par.category
            ELSE gp.category
-       END AS source_category
+       END AS source_category,
+       CASE
+           WHEN d.category   <> 'vat_on_fee' THEN d.ledger_type
+           WHEN par.category <> 'vat_on_fee' THEN par.ledger_type
+           ELSE gp.ledger_type
+       END AS source_type
 FROM direct AS d
 LEFT JOIN direct AS par
     ON par.shop_id = d.shop_id AND par.entry_id = d.parent_entry_id
