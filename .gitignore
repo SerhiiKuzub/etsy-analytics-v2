@@ -6,6 +6,9 @@
 *.bak
 *~
 data/
+data/*
+!data/demo/
+local/
 secrets/
 *.db
 __pycache__/
