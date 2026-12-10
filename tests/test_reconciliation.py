@@ -190,3 +190,18 @@ def test_funnel_orders_match_product_margin(rows):
         FROM marts.listing_funnel f
         LEFT JOIN marts.product_margin p USING (shop_id, listing_id)
         WHERE f.orders IS DISTINCT FROM coalesce(p.orders, 0)""")
+
+
+def test_channel_summary_matches_orders(rows):
+    no_rows(rows, """
+        SELECT shop_id, s.rev, o.rev, s.com, o.com
+        FROM (SELECT shop_id, sum(revenue) rev, sum(commissions) com,
+                     sum(offsite_ads_commissions) ad, sum(orders) n
+              FROM marts.channel_summary GROUP BY 1) s
+        JOIN (SELECT r.shop_id, sum(r.subtotal) rev, sum(c.commissions) com,
+                     sum(c.offsite_ads_commissions) ad, count(*) n
+              FROM staging.receipts r
+              JOIN marts.order_commissions c USING (shop_id, receipt_id)
+              WHERE r.status <> 'Canceled' GROUP BY 1) o USING (shop_id)
+        WHERE abs(s.rev - o.rev) > 0.005 OR abs(s.com - o.com) > 0.005
+           OR abs(s.ad - o.ad) > 0.005 OR s.n <> o.n""")
