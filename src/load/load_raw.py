@@ -4,6 +4,7 @@ Layout on disk: data/raw/<shop_code>/<entity>/<file>.json
 
 python -m src.load.load_raw
 """
+import json
 import os
 from collections import Counter
 from pathlib import Path
@@ -13,7 +14,7 @@ from dotenv import load_dotenv
 
 # src/load/load_raw.py -> parents[2] is the repository root
 ROOT = Path(__file__).resolve().parents[2]
-RAW_DIR = ROOT / "data" / "raw"
+DEFAULT_RAW_DIR = "data/raw"
 
 UPSERT_SHOP = """
 INSERT INTO raw.shops (shop_id, shop_code)
@@ -30,19 +31,36 @@ DO UPDATE SET payload = EXCLUDED.payload, loaded_at = now()
 
 
 def main() -> None:
-    # environment, but does not read .env itself, so load it first.
     load_dotenv(ROOT / ".env")
 
-    shop_codes = [c.strip() for c in os.environ["SHOP_CODES"].split(",") if c.strip()]
+    raw_dir = ROOT / os.environ.get("RAW_DIR", DEFAULT_RAW_DIR)
+    shops_file = raw_dir / "shops.json"
+    demo_ids = json.loads(shops_file.read_text(encoding="utf-8")) if shops_file.exists() else {}
+
+    if demo_ids:
+        shop_codes = list(demo_ids)
+    else:
+        shop_codes = [c.strip() for c in os.environ["SHOP_CODES"].split(",") if c.strip()]
     loaded = Counter()
 
-    # The "with" block commits on success and rolls back on any error.
     with psycopg.connect() as conn:
+        if demo_ids:
+            other = conn.execute(
+                "SELECT count(*) FROM raw.shops WHERE shop_id <> ALL(%s)",
+                ([int(v) for v in demo_ids.values()],),
+            ).fetchone()[0]
+            if other:
+                raise SystemExit("This database already holds other shops; "
+                                 "load demo data into an empty database (etsy_demo).")
+
         for code in shop_codes:
-            shop_id = int(os.environ[f"ETSY_SHOP_ID_{code.upper()}"])
+            if demo_ids:
+                shop_id = int(demo_ids[code])
+            else:
+                shop_id = int(os.environ[f"ETSY_SHOP_ID_{code.upper()}"])
             conn.execute(UPSERT_SHOP, (shop_id, code))
 
-            shop_dir = RAW_DIR / code
+            shop_dir = raw_dir / code
             if not shop_dir.is_dir():
                 print(f"WARNING: folder not found, skipped: {shop_dir}")
                 continue
@@ -52,8 +70,8 @@ def main() -> None:
                 if len(rel.parts) < 2:
                     print(f"WARNING: file outside an entity folder, skipped: {rel}")
                     continue
-                entity = rel.parts[0]                 # listings / receipts / ledger
-                file_name = "/".join(rel.parts[1:])   # name inside the entity folder
+                entity = rel.parts[0]
+                file_name = "/".join(rel.parts[1:])
                 text = path.read_text(encoding="utf-8-sig")
                 conn.execute(UPSERT_FILE, (shop_id, entity, file_name, text))
                 loaded[(code, entity)] += 1
