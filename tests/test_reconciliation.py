@@ -205,3 +205,22 @@ def test_channel_summary_matches_orders(rows):
               WHERE r.status <> 'Canceled' GROUP BY 1) o USING (shop_id)
         WHERE abs(s.rev - o.rev) > 0.005 OR abs(s.com - o.com) > 0.005
            OR abs(s.ad - o.ad) > 0.005 OR s.n <> o.n""")
+
+
+def test_ads_by_year_matches_channel_summary(rows):
+    no_rows(rows, """
+        SELECT shop_id, a.rev, c.rev, a.ad, c.ad, a.n, c.n
+        FROM (SELECT shop_id, sum(revenue) rev, sum(offsite_ads_cost) ad, sum(orders) n
+              FROM marts.ads_by_year GROUP BY 1) a
+        JOIN (SELECT shop_id, sum(revenue) rev, sum(offsite_ads_commissions) ad, sum(orders) n
+              FROM marts.channel_summary GROUP BY 1) c USING (shop_id)
+        WHERE abs(a.rev - c.rev) > 0.005 OR abs(a.ad - c.ad) > 0.005 OR a.n <> c.n""")
+
+
+def test_ads_by_year_etsy_ads_equals_ledger(rows):
+    no_rows(rows, """
+        SELECT shop_id, a.s, l.s
+        FROM (SELECT shop_id, sum(etsy_ads_cost) s FROM marts.ads_by_year GROUP BY 1) a
+        FULL JOIN (SELECT shop_id, -sum(amount) s FROM staging.ledger
+                   WHERE ledger_type = 'prolist' GROUP BY 1) l USING (shop_id)
+        WHERE abs(coalesce(a.s, 0) - coalesce(l.s, 0)) > 0.005""")
