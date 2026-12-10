@@ -7,6 +7,7 @@
 --   shop_cost_refund  refund of such a fee
 --   ads               Etsy Ads spend (prolist)
 --   pass_through      money that is not an Etsy fee: taxes, payouts, gross payments
+--   etsy_credit       money credited by Etsy, not tied to an order
 --   unknown           not understood yet, excluded from metrics
 
 CREATE TABLE IF NOT EXISTS staging.ledger_type_map (
@@ -44,7 +45,7 @@ INSERT INTO staging.ledger_type_map (ledger_type, category) VALUES
     ('REFUND_GROSS',                'pass_through'),
     ('DISBURSE2',                   'pass_through'),
     ('billing_payment',             'pass_through'),
-    ('transaction_quantity',        'unknown'),
+    ('transaction_quantity',        'shop_cost'),
     ('buyer_fee',                   'pass_through'),
-    ('MISC_CR_SL',                  'unknown')
+    ('MISC_CR_SL',                  'etsy_credit')
 ON CONFLICT (ledger_type) DO UPDATE SET category = EXCLUDED.category;
