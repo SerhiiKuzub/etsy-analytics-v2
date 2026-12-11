@@ -1,13 +1,24 @@
+"""Row counts. Demo counts are in git, counts for real data stay in local/."""
+import importlib.util
+from pathlib import Path
+
 import pytest
 
-import expected
 import expected_synthetic
+
+REAL = Path(__file__).resolve().parents[1] / "local" / "expected_real.py"
 
 
 @pytest.fixture
 def exp(rows):
-    synthetic = rows("SELECT max(shop_id) < 10000 FROM raw.shops")[0][0]
-    return expected_synthetic if synthetic else expected
+    if rows("SELECT max(shop_id) < 10000 FROM raw.shops")[0][0]:
+        return expected_synthetic
+    if not REAL.exists():
+        pytest.skip("counts for real data are not stored in git")
+    spec = importlib.util.spec_from_file_location("expected_real", REAL)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 def by_shop(rows):
