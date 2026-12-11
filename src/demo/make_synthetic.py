@@ -5,8 +5,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 OUT = Path("data/synthetic")
-SHOPS = {"shop_1": {"shop_id": 1001, "listings": 60},
-         "shop_2": {"shop_id": 1002, "listings": 30}}
+SHOPS = {"shop_1": {"shop_id": 1001, "listings": 60, "orders": 600},
+         "shop_2": {"shop_id": 1002, "listings": 30, "orders": 120}}
 START = int(datetime(2022, 1, 1, tzinfo=timezone.utc).timestamp())
 END = int(datetime(2026, 11, 30, tzinfo=timezone.utc).timestamp())
 rng = random.Random(42)
@@ -40,12 +40,54 @@ def make_listings(shop_id, count):
             "should_auto_renew": rng.random() < 0.8})
     return listings
 
+
+def make_receipts(shop_id, count, listings):
+    sellable = [x for x in listings if x["state"] != "draft"]
+    dates = sorted(START + int((END - START) * rng.random() ** 0.7) for _ in range(count))
+    receipts, line_no = [], 0
+    for n, created in enumerate(dates, 1):
+        available = [x for x in sellable if x["original_creation_timestamp"] <= created]
+        size = rng.choices([1, 2, 3], weights=[80, 15, 5])[0]
+        picked = rng.choices(available, weights=[x["views"] for x in available], k=size)
+        rate = rng.choices([0, 10, 20], weights=[60, 25, 15])[0]
+        lines, total, discount = [], 0, 0
+        for listing in picked:
+            line_no += 1
+            price = listing["price"]["amount"]
+            qty = rng.choices([1, 2], weights=[92, 8])[0]
+            coupon = price * qty * rate // 100
+            total += price * qty
+            discount += coupon
+            lines.append({"transaction_id": shop_id * 100_000_000 + line_no,
+                          "listing_id": listing["listing_id"], "quantity": qty,
+                          "price": money(price), "shop_coupon": coupon / 100})
+        subtotal = total - discount
+        shipping = rng.choice([0, 450, 650, 900])
+        tax = subtotal * 7 // 100 if rng.random() < 0.5 else 0
+        status = "Paid" if created > END - 14 * 86400 else "Completed"
+        if rng.random() < 0.015:
+            status = "Canceled"
+        receipts.append({
+            "receipt_id": shop_id * 10_000_000 + n, "created_timestamp": created,
+            "status": status, "is_paid": True, "is_shipped": status == "Completed",
+            "payment_method": rng.choices(["cc", "pp"], weights=[70, 30])[0],
+            "total_price": money(total), "discount_amt": money(discount),
+            "subtotal": money(subtotal), "total_shipping_cost": money(shipping),
+            "total_tax_cost": money(tax), "total_vat_cost": money(0),
+            "grandtotal": money(subtotal + shipping + tax), "transactions": lines})
+    return receipts
+
+
 def main():
     for code, shop in SHOPS.items():
         listings = make_listings(shop["shop_id"], shop["listings"])
         write(OUT / code / "listings" / "listings.json",
               {"count": len(listings), "results": listings})
         print(code, len(listings), "listings")
+        receipts = make_receipts(shop["shop_id"], shop["orders"], listings)
+        write(OUT / code / "receipts" / "receipts.json",
+              {"count": len(receipts), "results": receipts})
+        print(code, len(receipts), "orders")
     write(OUT / "shops.json", {c: s["shop_id"] for c, s in SHOPS.items()})
 
 if __name__ == "__main__":
