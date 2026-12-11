@@ -44,7 +44,7 @@ Tools: PostgreSQL 18, SQL, Python, pytest.
 ## Project structure
 
 ```
-sql/         16 SQL files, run in order
+sql/         SQL files, run in order
 src/extract  Etsy API download
 src/load     loading JSON into PostgreSQL
 src/demo     demo data generator
