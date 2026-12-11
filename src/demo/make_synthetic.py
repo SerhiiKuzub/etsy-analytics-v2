@@ -94,6 +94,60 @@ def make_payments(receipts):
     return payments
 
 
+def make_ledger(shop_id, receipts, payments, listings):
+    entries = []
+
+    def add(kind, ts, amount, ref_type="etsy", ref_id=0, parent=None):
+        entry = {"entry_id": shop_id * 1_000_000_000 + len(entries) + 1,
+                 "ledger_type": kind, "amount": amount, "currency": "USD",
+                 "created_timestamp": ts, "reference_type": ref_type,
+                 "reference_id": ref_id, "parent_entry_id": parent}
+        entries.append(entry)
+        return entry
+
+    card = {p["receipt_id"]: p for p in payments}
+    for x in listings:
+        add("listing", x["original_creation_timestamp"], -20, "listing", x["listing_id"])
+    for r in receipts:
+        ts, rid = r["created_timestamp"], r["receipt_id"]
+        canceled = r["status"] == "Canceled"
+        shipping, tax = r["total_shipping_cost"]["amount"], r["total_tax_cost"]["amount"]
+        fees = []
+        for line in r["transactions"]:
+            net = line["price"]["amount"] * line["quantity"] - round(line["shop_coupon"] * 100)
+            fees.append(("transaction_refund", add(
+                "transaction", ts, -(net * 65 // 1000), "transaction", line["transaction_id"])))
+        if shipping:
+            fees.append(("shipping_transaction_refund", add(
+                "shipping_transaction", ts, -(shipping * 65 // 1000), "receipt", rid)))
+        if tax:
+            add("sales_tax", ts, -tax, "receipt", rid)
+        if rid in card:
+            pay = card[rid]
+            add("PAYMENT_GROSS", ts, r["grandtotal"]["amount"], "shop_payment", pay["payment_id"])
+            fee = add("PAYMENT_PROCESSING_FEE", ts, -pay["amount_fees"]["amount"],
+                      "processing_fee", pay["payment_id"])
+            fees.append(("REFUND_PROCESSING_FEE", fee))
+        if canceled:
+            for kind, f in fees:
+                add(kind, ts + 2 * 86400, -f["amount"], f["reference_type"],
+                    f["reference_id"], f["entry_id"])
+            if rid in card:
+                add("REFUND_GROSS", ts + 2 * 86400, -r["grandtotal"]["amount"])
+        elif rng.random() < 0.12:
+            base = r["subtotal"]["amount"] + shipping
+            ad = add("offsite_ads_fee", ts, -(base * 15 // 100), "receipt", rid)
+            add("vat_seller_services", ts, -(-ad["amount"] // 5), parent=ad["entry_id"])
+    for _ in range(40):
+        add("prolist", rng.randint(START, START + 700 * 86400), -rng.randint(50, 400), "prolist")
+    balance = 0
+    entries.sort(key=lambda e: (e["created_timestamp"], e["entry_id"]))
+    for seq, e in enumerate(entries, 1):
+        balance += e["amount"]
+        e["sequence_number"], e["balance"] = seq, balance
+    return entries
+
+
 def main():
     for code, shop in SHOPS.items():
         listings = make_listings(shop["shop_id"], shop["listings"])
@@ -108,6 +162,10 @@ def main():
         write(OUT / code / "payments" / "payments.json",
               {"count": len(payments), "results": payments})
         print(code, len(payments), "payments")
+        ledger = make_ledger(shop["shop_id"], receipts, payments, listings)
+        write(OUT / code / "ledger" / "ledger.json",
+              {"count": len(ledger), "results": ledger})
+        print(code, len(ledger), "ledger entries")
     write(OUT / "shops.json", {c: s["shop_id"] for c, s in SHOPS.items()})
 
 if __name__ == "__main__":
