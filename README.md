@@ -80,6 +80,17 @@ python -m pytest tests -q
 
 All 33 tests should pass. Results from the demo data differ from the findings above.
 
+## Dashboard
+
+![Dashboard on demo data](docs/dashboard.png)
+![Offsite Ads tab](docs/dashboard_ads.png)
+
+After loading the demo data, run:
+
+```powershell
+streamlit run dashboard/app.py
+```
+
 ## Next steps
 
 - Power BI dashboard

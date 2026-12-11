@@ -2,3 +2,6 @@ requests
 python-dotenv
 psycopg[binary]
 pytest
+
+streamlit
+pandas
