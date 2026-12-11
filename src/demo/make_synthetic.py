@@ -78,6 +78,22 @@ def make_receipts(shop_id, count, listings):
     return receipts
 
 
+def make_payments(receipts):
+    payments = []
+    for r in receipts:
+        if r["payment_method"] != "cc":
+            continue
+        gross = r["grandtotal"]["amount"]
+        fee = gross * 3 // 100 + 25
+        payments.append({
+            "payment_id": r["receipt_id"] + 5_000_000,
+            "receipt_id": r["receipt_id"],
+            "amount_gross": money(gross), "amount_fees": money(fee),
+            "amount_net": money(gross - fee),
+            "create_timestamp": r["created_timestamp"], "status": "SETTLED"})
+    return payments
+
+
 def main():
     for code, shop in SHOPS.items():
         listings = make_listings(shop["shop_id"], shop["listings"])
@@ -88,6 +104,10 @@ def main():
         write(OUT / code / "receipts" / "receipts.json",
               {"count": len(receipts), "results": receipts})
         print(code, len(receipts), "orders")
+        payments = make_payments(receipts)
+        write(OUT / code / "payments" / "payments.json",
+              {"count": len(payments), "results": payments})
+        print(code, len(payments), "payments")
     write(OUT / "shops.json", {c: s["shop_id"] for c, s in SHOPS.items()})
 
 if __name__ == "__main__":
