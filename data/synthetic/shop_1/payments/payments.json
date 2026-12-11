@@ -1,0 +1,8825 @@
+{
+ "count": 420,
+ "results": [
+  {
+   "payment_id": 10015000001,
+   "receipt_id": 10010000001,
+   "amount_gross": {
+    "amount": 5152,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 179,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4973,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1643447338,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000002,
+   "receipt_id": 10010000002,
+   "amount_gross": {
+    "amount": 10600,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 343,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10257,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1643548973,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000004,
+   "receipt_id": 10010000004,
+   "amount_gross": {
+    "amount": 2359,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 95,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2264,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1646128177,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000005,
+   "receipt_id": 10010000005,
+   "amount_gross": {
+    "amount": 6624,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 223,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6401,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1646148176,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000006,
+   "receipt_id": 10010000006,
+   "amount_gross": {
+    "amount": 6410,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 217,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6193,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1646903228,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000007,
+   "receipt_id": 10010000007,
+   "amount_gross": {
+    "amount": 4654,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 164,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4490,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1647231051,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000008,
+   "receipt_id": 10010000008,
+   "amount_gross": {
+    "amount": 4350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 155,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4195,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1648772955,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000009,
+   "receipt_id": 10010000009,
+   "amount_gross": {
+    "amount": 2932,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 112,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2820,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1648862588,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000010,
+   "receipt_id": 10010000010,
+   "amount_gross": {
+    "amount": 1800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 79,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1721,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1649137667,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000012,
+   "receipt_id": 10010000012,
+   "amount_gross": {
+    "amount": 6379,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 216,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6163,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1651491127,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000015,
+   "receipt_id": 10010000015,
+   "amount_gross": {
+    "amount": 8415,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 277,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8138,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1653122693,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000016,
+   "receipt_id": 10010000016,
+   "amount_gross": {
+    "amount": 9720,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 316,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9404,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1653903037,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000017,
+   "receipt_id": 10010000017,
+   "amount_gross": {
+    "amount": 5350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5165,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1654513059,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000019,
+   "receipt_id": 10010000019,
+   "amount_gross": {
+    "amount": 2612,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 103,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2509,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1656092339,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000020,
+   "receipt_id": 10010000020,
+   "amount_gross": {
+    "amount": 4950,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 173,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4777,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1656420672,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000021,
+   "receipt_id": 10010000021,
+   "amount_gross": {
+    "amount": 4815,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 169,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4646,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1657240145,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000022,
+   "receipt_id": 10010000022,
+   "amount_gross": {
+    "amount": 8850,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 290,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8560,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1657345805,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000023,
+   "receipt_id": 10010000023,
+   "amount_gross": {
+    "amount": 6000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 205,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5795,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1657930414,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000024,
+   "receipt_id": 10010000024,
+   "amount_gross": {
+    "amount": 5350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5165,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1658227132,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000025,
+   "receipt_id": 10010000025,
+   "amount_gross": {
+    "amount": 18876,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 591,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 18285,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1658305569,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000026,
+   "receipt_id": 10010000026,
+   "amount_gross": {
+    "amount": 4815,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 169,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4646,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1658794032,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000027,
+   "receipt_id": 10010000027,
+   "amount_gross": {
+    "amount": 2205,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 91,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2114,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1658951091,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000028,
+   "receipt_id": 10010000028,
+   "amount_gross": {
+    "amount": 4194,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4044,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1659777460,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000029,
+   "receipt_id": 10010000029,
+   "amount_gross": {
+    "amount": 14774,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 468,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 14306,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1660398367,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000030,
+   "receipt_id": 10010000030,
+   "amount_gross": {
+    "amount": 8910,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 292,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8618,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1660667828,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000031,
+   "receipt_id": 10010000031,
+   "amount_gross": {
+    "amount": 2900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 112,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2788,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1660722934,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000032,
+   "receipt_id": 10010000032,
+   "amount_gross": {
+    "amount": 5211,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 181,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5030,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1660984749,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000033,
+   "receipt_id": 10010000033,
+   "amount_gross": {
+    "amount": 5715,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 196,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5519,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1662832337,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000034,
+   "receipt_id": 10010000034,
+   "amount_gross": {
+    "amount": 6650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 224,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6426,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1663429891,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000036,
+   "receipt_id": 10010000036,
+   "amount_gross": {
+    "amount": 10700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 346,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10354,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1664393958,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000037,
+   "receipt_id": 10010000037,
+   "amount_gross": {
+    "amount": 8453,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 278,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8175,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1664707170,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000039,
+   "receipt_id": 10010000039,
+   "amount_gross": {
+    "amount": 2750,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 107,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2643,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1665427638,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000040,
+   "receipt_id": 10010000040,
+   "amount_gross": {
+    "amount": 2077,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 87,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1990,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1665586842,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000041,
+   "receipt_id": 10010000041,
+   "amount_gross": {
+    "amount": 19700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 616,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 19084,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1665923858,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000042,
+   "receipt_id": 10010000042,
+   "amount_gross": {
+    "amount": 6000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 205,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5795,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1666064128,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000043,
+   "receipt_id": 10010000043,
+   "amount_gross": {
+    "amount": 5368,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 186,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5182,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1666296445,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000045,
+   "receipt_id": 10010000045,
+   "amount_gross": {
+    "amount": 2115,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 88,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2027,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1667551870,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000048,
+   "receipt_id": 10010000048,
+   "amount_gross": {
+    "amount": 2610,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 103,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2507,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1668735672,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000050,
+   "receipt_id": 10010000050,
+   "amount_gross": {
+    "amount": 6410,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 217,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6193,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1670000268,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000052,
+   "receipt_id": 10010000052,
+   "amount_gross": {
+    "amount": 2359,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 95,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2264,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1670402055,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000053,
+   "receipt_id": 10010000053,
+   "amount_gross": {
+    "amount": 6143,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 209,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5934,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1670436523,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000055,
+   "receipt_id": 10010000055,
+   "amount_gross": {
+    "amount": 5693,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 195,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5498,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1670850213,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000057,
+   "receipt_id": 10010000057,
+   "amount_gross": {
+    "amount": 5211,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 181,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5030,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1671311593,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000058,
+   "receipt_id": 10010000058,
+   "amount_gross": {
+    "amount": 4237,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 152,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4085,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1671584247,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000059,
+   "receipt_id": 10010000059,
+   "amount_gross": {
+    "amount": 10730,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 346,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10384,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1671709968,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000060,
+   "receipt_id": 10010000060,
+   "amount_gross": {
+    "amount": 6600,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 223,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6377,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1671744011,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000061,
+   "receipt_id": 10010000061,
+   "amount_gross": {
+    "amount": 5050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 176,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4874,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1671782233,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000063,
+   "receipt_id": 10010000063,
+   "amount_gross": {
+    "amount": 6624,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 223,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6401,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1673680080,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000064,
+   "receipt_id": 10010000064,
+   "amount_gross": {
+    "amount": 11750,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 377,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 11373,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1673707078,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000065,
+   "receipt_id": 10010000065,
+   "amount_gross": {
+    "amount": 14250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 452,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 13798,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1673856544,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000066,
+   "receipt_id": 10010000066,
+   "amount_gross": {
+    "amount": 5060,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 176,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4884,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1674854855,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000067,
+   "receipt_id": 10010000067,
+   "amount_gross": {
+    "amount": 4930,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 172,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4758,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1675135942,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000068,
+   "receipt_id": 10010000068,
+   "amount_gross": {
+    "amount": 4416,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 157,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4259,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1675611057,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000069,
+   "receipt_id": 10010000069,
+   "amount_gross": {
+    "amount": 12300,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 394,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 11906,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1675814075,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000070,
+   "receipt_id": 10010000070,
+   "amount_gross": {
+    "amount": 10882,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 351,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10531,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1676040755,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000072,
+   "receipt_id": 10010000072,
+   "amount_gross": {
+    "amount": 9000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 295,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8705,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1676423847,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000074,
+   "receipt_id": 10010000074,
+   "amount_gross": {
+    "amount": 3530,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 130,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1676588138,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000075,
+   "receipt_id": 10010000075,
+   "amount_gross": {
+    "amount": 10900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 352,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10548,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1677019634,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000076,
+   "receipt_id": 10010000076,
+   "amount_gross": {
+    "amount": 3850,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 140,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3710,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1677337454,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000077,
+   "receipt_id": 10010000077,
+   "amount_gross": {
+    "amount": 3800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 139,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3661,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1677409264,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000078,
+   "receipt_id": 10010000078,
+   "amount_gross": {
+    "amount": 5104,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 178,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4926,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1678155407,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000079,
+   "receipt_id": 10010000079,
+   "amount_gross": {
+    "amount": 3100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2982,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1678588091,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000081,
+   "receipt_id": 10010000081,
+   "amount_gross": {
+    "amount": 5180,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 180,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1679592877,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000082,
+   "receipt_id": 10010000082,
+   "amount_gross": {
+    "amount": 2750,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 107,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2643,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1680091999,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000083,
+   "receipt_id": 10010000083,
+   "amount_gross": {
+    "amount": 4708,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4542,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1680283678,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000084,
+   "receipt_id": 10010000084,
+   "amount_gross": {
+    "amount": 4350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 155,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4195,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1680501790,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000085,
+   "receipt_id": 10010000085,
+   "amount_gross": {
+    "amount": 5450,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 188,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5262,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1680743775,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000087,
+   "receipt_id": 10010000087,
+   "amount_gross": {
+    "amount": 7855,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 260,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7595,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1681219275,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000088,
+   "receipt_id": 10010000088,
+   "amount_gross": {
+    "amount": 6941,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 233,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6708,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1681602325,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000089,
+   "receipt_id": 10010000089,
+   "amount_gross": {
+    "amount": 5465,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 188,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5277,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1681802698,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000090,
+   "receipt_id": 10010000090,
+   "amount_gross": {
+    "amount": 5800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 199,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5601,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1681918385,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000091,
+   "receipt_id": 10010000091,
+   "amount_gross": {
+    "amount": 5040,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 176,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4864,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1682576866,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000092,
+   "receipt_id": 10010000092,
+   "amount_gross": {
+    "amount": 9148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 299,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8849,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1682904742,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000093,
+   "receipt_id": 10010000093,
+   "amount_gross": {
+    "amount": 3690,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 135,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3555,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1682935466,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000094,
+   "receipt_id": 10010000094,
+   "amount_gross": {
+    "amount": 2900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 112,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2788,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1683415767,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000096,
+   "receipt_id": 10010000096,
+   "amount_gross": {
+    "amount": 3200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1683589279,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000097,
+   "receipt_id": 10010000097,
+   "amount_gross": {
+    "amount": 4120,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3972,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1683665224,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000098,
+   "receipt_id": 10010000098,
+   "amount_gross": {
+    "amount": 5265,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 182,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5083,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1685078125,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000099,
+   "receipt_id": 10010000099,
+   "amount_gross": {
+    "amount": 20245,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 632,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 19613,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1685830614,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000100,
+   "receipt_id": 10010000100,
+   "amount_gross": {
+    "amount": 2720,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 106,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2614,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1686535377,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000101,
+   "receipt_id": 10010000101,
+   "amount_gross": {
+    "amount": 7512,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7262,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1686614698,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000102,
+   "receipt_id": 10010000102,
+   "amount_gross": {
+    "amount": 3071,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 117,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2954,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1686660673,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000103,
+   "receipt_id": 10010000103,
+   "amount_gross": {
+    "amount": 3639,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3505,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1686869843,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000104,
+   "receipt_id": 10010000104,
+   "amount_gross": {
+    "amount": 4400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 157,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4243,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1686879849,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000105,
+   "receipt_id": 10010000105,
+   "amount_gross": {
+    "amount": 4302,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 154,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1687562630,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000106,
+   "receipt_id": 10010000106,
+   "amount_gross": {
+    "amount": 3692,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 135,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3557,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1687739519,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000107,
+   "receipt_id": 10010000107,
+   "amount_gross": {
+    "amount": 5350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5165,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1687933963,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000108,
+   "receipt_id": 10010000108,
+   "amount_gross": {
+    "amount": 5304,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 184,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5120,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1687997438,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000111,
+   "receipt_id": 10010000111,
+   "amount_gross": {
+    "amount": 4194,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4044,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1689031646,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000112,
+   "receipt_id": 10010000112,
+   "amount_gross": {
+    "amount": 4490,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 159,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4331,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1689223257,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000113,
+   "receipt_id": 10010000113,
+   "amount_gross": {
+    "amount": 8350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 275,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8075,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1689429969,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000115,
+   "receipt_id": 10010000115,
+   "amount_gross": {
+    "amount": 4666,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 164,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4502,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1690197067,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000116,
+   "receipt_id": 10010000116,
+   "amount_gross": {
+    "amount": 4250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 152,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4098,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1691098306,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000118,
+   "receipt_id": 10010000118,
+   "amount_gross": {
+    "amount": 5350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5165,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1692487993,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000119,
+   "receipt_id": 10010000119,
+   "amount_gross": {
+    "amount": 3071,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 117,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2954,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1692597655,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000120,
+   "receipt_id": 10010000120,
+   "amount_gross": {
+    "amount": 5550,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 191,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5359,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1693159117,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000121,
+   "receipt_id": 10010000121,
+   "amount_gross": {
+    "amount": 9350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 305,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9045,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1693195238,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000123,
+   "receipt_id": 10010000123,
+   "amount_gross": {
+    "amount": 3098,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 117,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2981,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1693455272,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000126,
+   "receipt_id": 10010000126,
+   "amount_gross": {
+    "amount": 3271,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 123,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1694008559,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000130,
+   "receipt_id": 10010000130,
+   "amount_gross": {
+    "amount": 2739,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 107,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2632,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1695425652,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000133,
+   "receipt_id": 10010000133,
+   "amount_gross": {
+    "amount": 2621,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 103,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2518,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1696145512,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000134,
+   "receipt_id": 10010000134,
+   "amount_gross": {
+    "amount": 4020,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 145,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3875,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1696648467,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000135,
+   "receipt_id": 10010000135,
+   "amount_gross": {
+    "amount": 2855,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 110,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2745,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1696999102,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000136,
+   "receipt_id": 10010000136,
+   "amount_gross": {
+    "amount": 21101,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 658,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 20443,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1697042644,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000138,
+   "receipt_id": 10010000138,
+   "amount_gross": {
+    "amount": 9288,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 303,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8985,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1697730411,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000139,
+   "receipt_id": 10010000139,
+   "amount_gross": {
+    "amount": 7700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 256,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7444,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1697958199,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000140,
+   "receipt_id": 10010000140,
+   "amount_gross": {
+    "amount": 6000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 205,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5795,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1698213286,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000141,
+   "receipt_id": 10010000141,
+   "amount_gross": {
+    "amount": 5265,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 182,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5083,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1698668056,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000142,
+   "receipt_id": 10010000142,
+   "amount_gross": {
+    "amount": 4708,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4542,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1698694906,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000143,
+   "receipt_id": 10010000143,
+   "amount_gross": {
+    "amount": 4484,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 159,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4325,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1699745975,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000146,
+   "receipt_id": 10010000146,
+   "amount_gross": {
+    "amount": 6388,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 216,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6172,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1699960473,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000147,
+   "receipt_id": 10010000147,
+   "amount_gross": {
+    "amount": 10615,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 343,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10272,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1700382374,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000148,
+   "receipt_id": 10010000148,
+   "amount_gross": {
+    "amount": 5490,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 189,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5301,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1700603063,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000149,
+   "receipt_id": 10010000149,
+   "amount_gross": {
+    "amount": 5350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5165,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1700634566,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000151,
+   "receipt_id": 10010000151,
+   "amount_gross": {
+    "amount": 5100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 178,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4922,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1702570057,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000152,
+   "receipt_id": 10010000152,
+   "amount_gross": {
+    "amount": 4074,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 147,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3927,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1702902199,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000156,
+   "receipt_id": 10010000156,
+   "amount_gross": {
+    "amount": 4900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 172,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4728,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1703530152,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000157,
+   "receipt_id": 10010000157,
+   "amount_gross": {
+    "amount": 4718,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4552,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1703671997,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000158,
+   "receipt_id": 10010000158,
+   "amount_gross": {
+    "amount": 4126,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3978,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1703699033,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000159,
+   "receipt_id": 10010000159,
+   "amount_gross": {
+    "amount": 6850,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 230,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6620,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1703784660,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000161,
+   "receipt_id": 10010000161,
+   "amount_gross": {
+    "amount": 5000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 175,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4825,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1703984709,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000162,
+   "receipt_id": 10010000162,
+   "amount_gross": {
+    "amount": 2420,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 97,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2323,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1705029647,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000163,
+   "receipt_id": 10010000163,
+   "amount_gross": {
+    "amount": 10950,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 353,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10597,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1705054957,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000164,
+   "receipt_id": 10010000164,
+   "amount_gross": {
+    "amount": 3060,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 116,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2944,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1705094212,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000165,
+   "receipt_id": 10010000165,
+   "amount_gross": {
+    "amount": 3600,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 133,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3467,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1705560431,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000166,
+   "receipt_id": 10010000166,
+   "amount_gross": {
+    "amount": 4320,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 154,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1705879666,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000167,
+   "receipt_id": 10010000167,
+   "amount_gross": {
+    "amount": 7896,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 261,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7635,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1705941552,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000168,
+   "receipt_id": 10010000168,
+   "amount_gross": {
+    "amount": 5618,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 193,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5425,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1706358208,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000169,
+   "receipt_id": 10010000169,
+   "amount_gross": {
+    "amount": 4800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 169,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4631,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1706689073,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000174,
+   "receipt_id": 10010000174,
+   "amount_gross": {
+    "amount": 4718,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4552,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1708065835,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000175,
+   "receipt_id": 10010000175,
+   "amount_gross": {
+    "amount": 9341,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 305,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9036,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1708321252,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000177,
+   "receipt_id": 10010000177,
+   "amount_gross": {
+    "amount": 2900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 112,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2788,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1708560675,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000178,
+   "receipt_id": 10010000178,
+   "amount_gross": {
+    "amount": 4900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 172,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4728,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1708688517,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000181,
+   "receipt_id": 10010000181,
+   "amount_gross": {
+    "amount": 4800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 169,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4631,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1709117931,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000182,
+   "receipt_id": 10010000182,
+   "amount_gross": {
+    "amount": 8800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 289,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8511,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1709969487,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000183,
+   "receipt_id": 10010000183,
+   "amount_gross": {
+    "amount": 5994,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 204,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5790,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1710298279,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000184,
+   "receipt_id": 10010000184,
+   "amount_gross": {
+    "amount": 3103,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2985,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1711080189,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000185,
+   "receipt_id": 10010000185,
+   "amount_gross": {
+    "amount": 4742,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 167,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4575,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1711163144,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000186,
+   "receipt_id": 10010000186,
+   "amount_gross": {
+    "amount": 3874,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 141,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3733,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1711308183,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000187,
+   "receipt_id": 10010000187,
+   "amount_gross": {
+    "amount": 3424,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 127,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3297,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1711383937,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000188,
+   "receipt_id": 10010000188,
+   "amount_gross": {
+    "amount": 4088,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 147,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3941,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1711598979,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000189,
+   "receipt_id": 10010000189,
+   "amount_gross": {
+    "amount": 6700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 226,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6474,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1712044737,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000193,
+   "receipt_id": 10010000193,
+   "amount_gross": {
+    "amount": 10500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 340,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10160,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1712448786,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000194,
+   "receipt_id": 10010000194,
+   "amount_gross": {
+    "amount": 6374,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 216,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6158,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1712828952,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000195,
+   "receipt_id": 10010000195,
+   "amount_gross": {
+    "amount": 4003,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 145,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3858,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1713619547,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000196,
+   "receipt_id": 10010000196,
+   "amount_gross": {
+    "amount": 1600,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 73,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1527,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1713642672,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000197,
+   "receipt_id": 10010000197,
+   "amount_gross": {
+    "amount": 3981,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 144,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3837,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1713675153,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000199,
+   "receipt_id": 10010000199,
+   "amount_gross": {
+    "amount": 12285,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 393,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 11892,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1713886256,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000201,
+   "receipt_id": 10010000201,
+   "amount_gross": {
+    "amount": 14400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 457,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 13943,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1714602136,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000202,
+   "receipt_id": 10010000202,
+   "amount_gross": {
+    "amount": 4050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 146,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3904,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1714668064,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000203,
+   "receipt_id": 10010000203,
+   "amount_gross": {
+    "amount": 4622,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 163,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4459,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1715025179,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000204,
+   "receipt_id": 10010000204,
+   "amount_gross": {
+    "amount": 4900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 172,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4728,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1715573128,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000205,
+   "receipt_id": 10010000205,
+   "amount_gross": {
+    "amount": 10494,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 339,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10155,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1715673274,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000206,
+   "receipt_id": 10010000206,
+   "amount_gross": {
+    "amount": 5350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5165,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1715862661,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000209,
+   "receipt_id": 10010000209,
+   "amount_gross": {
+    "amount": 7016,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 235,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6781,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1717658239,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000210,
+   "receipt_id": 10010000210,
+   "amount_gross": {
+    "amount": 2420,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 97,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2323,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1717920078,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000213,
+   "receipt_id": 10010000213,
+   "amount_gross": {
+    "amount": 5137,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 179,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4958,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1718904785,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000214,
+   "receipt_id": 10010000214,
+   "amount_gross": {
+    "amount": 4655,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 164,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4491,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1718983457,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000215,
+   "receipt_id": 10010000215,
+   "amount_gross": {
+    "amount": 4815,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 169,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4646,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1719586604,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000216,
+   "receipt_id": 10010000216,
+   "amount_gross": {
+    "amount": 6000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 205,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5795,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1719734620,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000217,
+   "receipt_id": 10010000217,
+   "amount_gross": {
+    "amount": 4666,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 164,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4502,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1719763344,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000218,
+   "receipt_id": 10010000218,
+   "amount_gross": {
+    "amount": 3100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2982,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1720252653,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000221,
+   "receipt_id": 10010000221,
+   "amount_gross": {
+    "amount": 2547,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 101,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2446,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1721934007,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000224,
+   "receipt_id": 10010000224,
+   "amount_gross": {
+    "amount": 3200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1722723733,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000225,
+   "receipt_id": 10010000225,
+   "amount_gross": {
+    "amount": 2700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 106,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2594,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1722842590,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000226,
+   "receipt_id": 10010000226,
+   "amount_gross": {
+    "amount": 3114,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2996,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1723207128,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000227,
+   "receipt_id": 10010000227,
+   "amount_gross": {
+    "amount": 1626,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 73,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1553,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1723767425,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000230,
+   "receipt_id": 10010000230,
+   "amount_gross": {
+    "amount": 10004,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 325,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9679,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1724494608,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000231,
+   "receipt_id": 10010000231,
+   "amount_gross": {
+    "amount": 3874,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 141,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3733,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1724726001,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000232,
+   "receipt_id": 10010000232,
+   "amount_gross": {
+    "amount": 5554,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 191,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5363,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1724734180,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000233,
+   "receipt_id": 10010000233,
+   "amount_gross": {
+    "amount": 4579,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 162,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4417,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1724882062,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000234,
+   "receipt_id": 10010000234,
+   "amount_gross": {
+    "amount": 4558,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 161,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4397,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1725324394,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000235,
+   "receipt_id": 10010000235,
+   "amount_gross": {
+    "amount": 5800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 199,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5601,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1725423766,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000236,
+   "receipt_id": 10010000236,
+   "amount_gross": {
+    "amount": 9702,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 316,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9386,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1726052914,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000237,
+   "receipt_id": 10010000237,
+   "amount_gross": {
+    "amount": 3550,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 131,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3419,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1726169352,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000242,
+   "receipt_id": 10010000242,
+   "amount_gross": {
+    "amount": 10150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 329,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9821,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1727404205,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000243,
+   "receipt_id": 10010000243,
+   "amount_gross": {
+    "amount": 4758,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 167,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4591,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1727981053,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000244,
+   "receipt_id": 10010000244,
+   "amount_gross": {
+    "amount": 4718,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4552,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1728285211,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000245,
+   "receipt_id": 10010000245,
+   "amount_gross": {
+    "amount": 2376,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 96,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2280,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1728307772,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000246,
+   "receipt_id": 10010000246,
+   "amount_gross": {
+    "amount": 3200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1728356941,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000248,
+   "receipt_id": 10010000248,
+   "amount_gross": {
+    "amount": 5250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 182,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5068,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1728526254,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000250,
+   "receipt_id": 10010000250,
+   "amount_gross": {
+    "amount": 1827,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 79,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1748,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1728711754,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000251,
+   "receipt_id": 10010000251,
+   "amount_gross": {
+    "amount": 5211,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 181,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5030,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1728752668,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000252,
+   "receipt_id": 10010000252,
+   "amount_gross": {
+    "amount": 4558,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 161,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4397,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1729695489,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000254,
+   "receipt_id": 10010000254,
+   "amount_gross": {
+    "amount": 3638,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3504,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1729840321,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000255,
+   "receipt_id": 10010000255,
+   "amount_gross": {
+    "amount": 2359,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 95,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2264,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1730107889,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000256,
+   "receipt_id": 10010000256,
+   "amount_gross": {
+    "amount": 2900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 112,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2788,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1730127812,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000257,
+   "receipt_id": 10010000257,
+   "amount_gross": {
+    "amount": 4302,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 154,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1730137668,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000259,
+   "receipt_id": 10010000259,
+   "amount_gross": {
+    "amount": 5850,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1730275421,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000261,
+   "receipt_id": 10010000261,
+   "amount_gross": {
+    "amount": 1640,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 74,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1566,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1730290339,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000262,
+   "receipt_id": 10010000262,
+   "amount_gross": {
+    "amount": 3200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1730361612,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000263,
+   "receipt_id": 10010000263,
+   "amount_gross": {
+    "amount": 4230,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 151,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1730579039,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000265,
+   "receipt_id": 10010000265,
+   "amount_gross": {
+    "amount": 7498,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 249,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7249,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1731157643,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000266,
+   "receipt_id": 10010000266,
+   "amount_gross": {
+    "amount": 9550,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 311,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9239,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1731198421,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000268,
+   "receipt_id": 10010000268,
+   "amount_gross": {
+    "amount": 5660,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 194,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5466,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1732296090,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000270,
+   "receipt_id": 10010000270,
+   "amount_gross": {
+    "amount": 5608,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 193,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5415,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1732808660,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000272,
+   "receipt_id": 10010000272,
+   "amount_gross": {
+    "amount": 2500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1733414659,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000273,
+   "receipt_id": 10010000273,
+   "amount_gross": {
+    "amount": 5300,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 184,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5116,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1733584235,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000274,
+   "receipt_id": 10010000274,
+   "amount_gross": {
+    "amount": 2150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 89,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2061,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1733971683,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000275,
+   "receipt_id": 10010000275,
+   "amount_gross": {
+    "amount": 7383,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 246,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7137,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1734155333,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000276,
+   "receipt_id": 10010000276,
+   "amount_gross": {
+    "amount": 4222,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 151,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4071,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1734288970,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000279,
+   "receipt_id": 10010000279,
+   "amount_gross": {
+    "amount": 2344,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 95,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2249,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1734878818,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000281,
+   "receipt_id": 10010000281,
+   "amount_gross": {
+    "amount": 1627,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 73,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1554,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1735021688,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000282,
+   "receipt_id": 10010000282,
+   "amount_gross": {
+    "amount": 3130,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3012,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1735106157,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000283,
+   "receipt_id": 10010000283,
+   "amount_gross": {
+    "amount": 2750,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 107,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2643,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1735180382,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000284,
+   "receipt_id": 10010000284,
+   "amount_gross": {
+    "amount": 11074,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 357,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10717,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1735188087,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000285,
+   "receipt_id": 10010000285,
+   "amount_gross": {
+    "amount": 3009,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 115,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2894,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1735301841,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000286,
+   "receipt_id": 10010000286,
+   "amount_gross": {
+    "amount": 2655,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 104,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2551,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1735422475,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000289,
+   "receipt_id": 10010000289,
+   "amount_gross": {
+    "amount": 2483,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 99,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2384,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1735972275,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000290,
+   "receipt_id": 10010000290,
+   "amount_gross": {
+    "amount": 6624,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 223,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6401,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1736192770,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000292,
+   "receipt_id": 10010000292,
+   "amount_gross": {
+    "amount": 3850,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 140,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3710,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1736472941,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000293,
+   "receipt_id": 10010000293,
+   "amount_gross": {
+    "amount": 6374,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 216,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6158,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1736715720,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000294,
+   "receipt_id": 10010000294,
+   "amount_gross": {
+    "amount": 4622,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 163,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4459,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1736922062,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000295,
+   "receipt_id": 10010000295,
+   "amount_gross": {
+    "amount": 5786,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 198,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5588,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1737441096,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000296,
+   "receipt_id": 10010000296,
+   "amount_gross": {
+    "amount": 5100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 178,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4922,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1737507997,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000297,
+   "receipt_id": 10010000297,
+   "amount_gross": {
+    "amount": 1605,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 73,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1532,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1737591875,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000299,
+   "receipt_id": 10010000299,
+   "amount_gross": {
+    "amount": 8522,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 280,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8242,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1738351220,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000300,
+   "receipt_id": 10010000300,
+   "amount_gross": {
+    "amount": 3650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3516,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1739257236,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000302,
+   "receipt_id": 10010000302,
+   "amount_gross": {
+    "amount": 10914,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 352,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10562,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1739677064,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000303,
+   "receipt_id": 10010000303,
+   "amount_gross": {
+    "amount": 5136,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 179,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4957,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1739850038,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000305,
+   "receipt_id": 10010000305,
+   "amount_gross": {
+    "amount": 6741,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 227,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6514,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1740455215,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000307,
+   "receipt_id": 10010000307,
+   "amount_gross": {
+    "amount": 5715,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 196,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5519,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1740503119,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000308,
+   "receipt_id": 10010000308,
+   "amount_gross": {
+    "amount": 12527,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 12127,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1740535180,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000309,
+   "receipt_id": 10010000309,
+   "amount_gross": {
+    "amount": 3400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 127,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3273,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1740924295,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000310,
+   "receipt_id": 10010000310,
+   "amount_gross": {
+    "amount": 11760,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 377,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 11383,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1741150599,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000311,
+   "receipt_id": 10010000311,
+   "amount_gross": {
+    "amount": 4500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 160,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4340,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1741243256,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000313,
+   "receipt_id": 10010000313,
+   "amount_gross": {
+    "amount": 3650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3516,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1741613786,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000314,
+   "receipt_id": 10010000314,
+   "amount_gross": {
+    "amount": 9050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 296,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8754,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1742029408,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000315,
+   "receipt_id": 10010000315,
+   "amount_gross": {
+    "amount": 4370,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 156,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4214,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1742138412,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000318,
+   "receipt_id": 10010000318,
+   "amount_gross": {
+    "amount": 3650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3516,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1742779370,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000322,
+   "receipt_id": 10010000322,
+   "amount_gross": {
+    "amount": 3105,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2987,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1743156995,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000324,
+   "receipt_id": 10010000324,
+   "amount_gross": {
+    "amount": 5180,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 180,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1743284913,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000325,
+   "receipt_id": 10010000325,
+   "amount_gross": {
+    "amount": 2400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 97,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2303,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1743428472,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000326,
+   "receipt_id": 10010000326,
+   "amount_gross": {
+    "amount": 2750,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 107,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2643,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1743818414,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000327,
+   "receipt_id": 10010000327,
+   "amount_gross": {
+    "amount": 6036,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 206,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5830,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1744469111,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000329,
+   "receipt_id": 10010000329,
+   "amount_gross": {
+    "amount": 1200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 61,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1139,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1744653822,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000332,
+   "receipt_id": 10010000332,
+   "amount_gross": {
+    "amount": 8700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 286,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8414,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1745051781,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000333,
+   "receipt_id": 10010000333,
+   "amount_gross": {
+    "amount": 4034,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 146,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3888,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1745102239,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000335,
+   "receipt_id": 10010000335,
+   "amount_gross": {
+    "amount": 2500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1745473325,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000337,
+   "receipt_id": 10010000337,
+   "amount_gross": {
+    "amount": 6250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 212,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6038,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1745821995,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000338,
+   "receipt_id": 10010000338,
+   "amount_gross": {
+    "amount": 3350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3225,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1746096603,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000339,
+   "receipt_id": 10010000339,
+   "amount_gross": {
+    "amount": 5250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 182,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5068,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1746101189,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000340,
+   "receipt_id": 10010000340,
+   "amount_gross": {
+    "amount": 3650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3516,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1746192410,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000341,
+   "receipt_id": 10010000341,
+   "amount_gross": {
+    "amount": 6250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 212,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6038,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1746242005,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000342,
+   "receipt_id": 10010000342,
+   "amount_gross": {
+    "amount": 5100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 178,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4922,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1746590067,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000343,
+   "receipt_id": 10010000343,
+   "amount_gross": {
+    "amount": 7300,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 244,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7056,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1746801689,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000345,
+   "receipt_id": 10010000345,
+   "amount_gross": {
+    "amount": 7450,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 248,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7202,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1747438074,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000346,
+   "receipt_id": 10010000346,
+   "amount_gross": {
+    "amount": 3650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3516,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1747536142,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000347,
+   "receipt_id": 10010000347,
+   "amount_gross": {
+    "amount": 13150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 419,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 12731,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1747680772,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000351,
+   "receipt_id": 10010000351,
+   "amount_gross": {
+    "amount": 10958,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 353,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10605,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1748614471,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000352,
+   "receipt_id": 10010000352,
+   "amount_gross": {
+    "amount": 4500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 160,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4340,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1749037178,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000353,
+   "receipt_id": 10010000353,
+   "amount_gross": {
+    "amount": 4730,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4564,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1749313001,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000356,
+   "receipt_id": 10010000356,
+   "amount_gross": {
+    "amount": 3874,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 141,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3733,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1750196128,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000357,
+   "receipt_id": 10010000357,
+   "amount_gross": {
+    "amount": 6890,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 231,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6659,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1750207328,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000358,
+   "receipt_id": 10010000358,
+   "amount_gross": {
+    "amount": 2864,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 110,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2754,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1750290331,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000359,
+   "receipt_id": 10010000359,
+   "amount_gross": {
+    "amount": 3325,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 124,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3201,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1750445603,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000360,
+   "receipt_id": 10010000360,
+   "amount_gross": {
+    "amount": 3350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3225,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1750517918,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000362,
+   "receipt_id": 10010000362,
+   "amount_gross": {
+    "amount": 5700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 196,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5504,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1751109237,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000364,
+   "receipt_id": 10010000364,
+   "amount_gross": {
+    "amount": 3170,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 120,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1751879054,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000366,
+   "receipt_id": 10010000366,
+   "amount_gross": {
+    "amount": 3424,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 127,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3297,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1752043950,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000369,
+   "receipt_id": 10010000369,
+   "amount_gross": {
+    "amount": 4300,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 154,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4146,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1752946208,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000370,
+   "receipt_id": 10010000370,
+   "amount_gross": {
+    "amount": 2383,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 96,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2287,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1753095551,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000373,
+   "receipt_id": 10010000373,
+   "amount_gross": {
+    "amount": 3259,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 122,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3137,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1753559682,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000375,
+   "receipt_id": 10010000375,
+   "amount_gross": {
+    "amount": 2000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 85,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1915,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1753760299,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000376,
+   "receipt_id": 10010000376,
+   "amount_gross": {
+    "amount": 6400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 217,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6183,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1753988153,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000379,
+   "receipt_id": 10010000379,
+   "amount_gross": {
+    "amount": 4409,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 157,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4252,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1754742630,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000381,
+   "receipt_id": 10010000381,
+   "amount_gross": {
+    "amount": 5000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 175,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4825,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1755193382,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000382,
+   "receipt_id": 10010000382,
+   "amount_gross": {
+    "amount": 3100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2982,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1755353389,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000383,
+   "receipt_id": 10010000383,
+   "amount_gross": {
+    "amount": 12500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 12100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1755625419,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000384,
+   "receipt_id": 10010000384,
+   "amount_gross": {
+    "amount": 1894,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 81,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1813,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1755758744,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000385,
+   "receipt_id": 10010000385,
+   "amount_gross": {
+    "amount": 1000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 55,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 945,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1755831899,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000386,
+   "receipt_id": 10010000386,
+   "amount_gross": {
+    "amount": 8450,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 278,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8172,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1756235287,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000389,
+   "receipt_id": 10010000389,
+   "amount_gross": {
+    "amount": 2700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 106,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2594,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1756659801,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000393,
+   "receipt_id": 10010000393,
+   "amount_gross": {
+    "amount": 3350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3225,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1757022817,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000394,
+   "receipt_id": 10010000394,
+   "amount_gross": {
+    "amount": 1620,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 73,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1547,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1757115625,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000395,
+   "receipt_id": 10010000395,
+   "amount_gross": {
+    "amount": 2250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 92,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2158,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1757217533,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000396,
+   "receipt_id": 10010000396,
+   "amount_gross": {
+    "amount": 4905,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 172,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4733,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1757330452,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000397,
+   "receipt_id": 10010000397,
+   "amount_gross": {
+    "amount": 5400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 187,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5213,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1757504512,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000398,
+   "receipt_id": 10010000398,
+   "amount_gross": {
+    "amount": 9450,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 308,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9142,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1757533039,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000399,
+   "receipt_id": 10010000399,
+   "amount_gross": {
+    "amount": 14003,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 445,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 13558,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1757752670,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000400,
+   "receipt_id": 10010000400,
+   "amount_gross": {
+    "amount": 3189,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 120,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3069,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1758120068,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000404,
+   "receipt_id": 10010000404,
+   "amount_gross": {
+    "amount": 2880,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 111,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2769,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1758449573,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000406,
+   "receipt_id": 10010000406,
+   "amount_gross": {
+    "amount": 14400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 457,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 13943,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1759033363,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000407,
+   "receipt_id": 10010000407,
+   "amount_gross": {
+    "amount": 2183,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 90,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2093,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1759052089,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000408,
+   "receipt_id": 10010000408,
+   "amount_gross": {
+    "amount": 3360,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3235,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1759140083,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000409,
+   "receipt_id": 10010000409,
+   "amount_gross": {
+    "amount": 9450,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 308,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9142,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760015581,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000410,
+   "receipt_id": 10010000410,
+   "amount_gross": {
+    "amount": 12420,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 397,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 12023,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760030067,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000411,
+   "receipt_id": 10010000411,
+   "amount_gross": {
+    "amount": 3009,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 115,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2894,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760066272,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000412,
+   "receipt_id": 10010000412,
+   "amount_gross": {
+    "amount": 6400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 217,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6183,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760222629,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000413,
+   "receipt_id": 10010000413,
+   "amount_gross": {
+    "amount": 3150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 119,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3031,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760379584,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000414,
+   "receipt_id": 10010000414,
+   "amount_gross": {
+    "amount": 4237,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 152,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4085,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760613849,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000415,
+   "receipt_id": 10010000415,
+   "amount_gross": {
+    "amount": 2867,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 111,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2756,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760756617,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000416,
+   "receipt_id": 10010000416,
+   "amount_gross": {
+    "amount": 2618,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 103,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2515,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760867773,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000417,
+   "receipt_id": 10010000417,
+   "amount_gross": {
+    "amount": 2675,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 105,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2570,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1760985138,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000418,
+   "receipt_id": 10010000418,
+   "amount_gross": {
+    "amount": 6374,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 216,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6158,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1761024789,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000419,
+   "receipt_id": 10010000419,
+   "amount_gross": {
+    "amount": 6042,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 206,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5836,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1761438077,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000420,
+   "receipt_id": 10010000420,
+   "amount_gross": {
+    "amount": 5211,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 181,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5030,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1761447873,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000421,
+   "receipt_id": 10010000421,
+   "amount_gross": {
+    "amount": 2900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 112,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2788,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1761538716,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000422,
+   "receipt_id": 10010000422,
+   "amount_gross": {
+    "amount": 4460,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 158,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4302,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1761717952,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000423,
+   "receipt_id": 10010000423,
+   "amount_gross": {
+    "amount": 13900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 442,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 13458,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1761893020,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000424,
+   "receipt_id": 10010000424,
+   "amount_gross": {
+    "amount": 2790,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 108,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2682,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1761964904,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000425,
+   "receipt_id": 10010000425,
+   "amount_gross": {
+    "amount": 2700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 106,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2594,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1762075814,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000427,
+   "receipt_id": 10010000427,
+   "amount_gross": {
+    "amount": 5350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5165,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1762110644,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000428,
+   "receipt_id": 10010000428,
+   "amount_gross": {
+    "amount": 5700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 196,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5504,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1762193088,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000431,
+   "receipt_id": 10010000431,
+   "amount_gross": {
+    "amount": 2500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1763747985,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000432,
+   "receipt_id": 10010000432,
+   "amount_gross": {
+    "amount": 4555,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 161,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4394,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1764001371,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000433,
+   "receipt_id": 10010000433,
+   "amount_gross": {
+    "amount": 2826,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 109,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2717,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1764163926,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000434,
+   "receipt_id": 10010000434,
+   "amount_gross": {
+    "amount": 5786,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 198,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5588,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1764255539,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000435,
+   "receipt_id": 10010000435,
+   "amount_gross": {
+    "amount": 2900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 112,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2788,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1764266127,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000438,
+   "receipt_id": 10010000438,
+   "amount_gross": {
+    "amount": 2055,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 86,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1969,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1764447458,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000439,
+   "receipt_id": 10010000439,
+   "amount_gross": {
+    "amount": 2633,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 103,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2530,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1764659447,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000441,
+   "receipt_id": 10010000441,
+   "amount_gross": {
+    "amount": 4815,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 169,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4646,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1765631146,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000442,
+   "receipt_id": 10010000442,
+   "amount_gross": {
+    "amount": 9750,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 317,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9433,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1766396880,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000443,
+   "receipt_id": 10010000443,
+   "amount_gross": {
+    "amount": 3200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1766550506,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000444,
+   "receipt_id": 10010000444,
+   "amount_gross": {
+    "amount": 5180,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 180,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1766743863,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000446,
+   "receipt_id": 10010000446,
+   "amount_gross": {
+    "amount": 4610,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 163,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4447,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1766912579,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000447,
+   "receipt_id": 10010000447,
+   "amount_gross": {
+    "amount": 4500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 160,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4340,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1767093841,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000448,
+   "receipt_id": 10010000448,
+   "amount_gross": {
+    "amount": 3200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1767098145,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000449,
+   "receipt_id": 10010000449,
+   "amount_gross": {
+    "amount": 6366,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 215,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6151,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1767211930,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000451,
+   "receipt_id": 10010000451,
+   "amount_gross": {
+    "amount": 4500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 160,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4340,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1767264828,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000452,
+   "receipt_id": 10010000452,
+   "amount_gross": {
+    "amount": 4610,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 163,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4447,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1767317847,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000455,
+   "receipt_id": 10010000455,
+   "amount_gross": {
+    "amount": 1540,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 71,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1469,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1767426975,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000456,
+   "receipt_id": 10010000456,
+   "amount_gross": {
+    "amount": 7785,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 258,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 7527,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1767601784,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000458,
+   "receipt_id": 10010000458,
+   "amount_gross": {
+    "amount": 9437,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 308,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9129,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1768309196,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000459,
+   "receipt_id": 10010000459,
+   "amount_gross": {
+    "amount": 5304,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 184,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5120,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1768465650,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000460,
+   "receipt_id": 10010000460,
+   "amount_gross": {
+    "amount": 3350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3225,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1768486218,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000462,
+   "receipt_id": 10010000462,
+   "amount_gross": {
+    "amount": 6741,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 227,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6514,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1768835070,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000465,
+   "receipt_id": 10010000465,
+   "amount_gross": {
+    "amount": 5554,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 191,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5363,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1769212370,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000466,
+   "receipt_id": 10010000466,
+   "amount_gross": {
+    "amount": 7016,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 235,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6781,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1769428586,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000468,
+   "receipt_id": 10010000468,
+   "amount_gross": {
+    "amount": 3521,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 130,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3391,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1769959612,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000470,
+   "receipt_id": 10010000470,
+   "amount_gross": {
+    "amount": 5137,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 179,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4958,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1770882465,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000472,
+   "receipt_id": 10010000472,
+   "amount_gross": {
+    "amount": 2600,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 103,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2497,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1771629593,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000473,
+   "receipt_id": 10010000473,
+   "amount_gross": {
+    "amount": 6250,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 212,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6038,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1772045837,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000474,
+   "receipt_id": 10010000474,
+   "amount_gross": {
+    "amount": 10865,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10515,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1772166305,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000476,
+   "receipt_id": 10010000476,
+   "amount_gross": {
+    "amount": 2150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 89,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2061,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1772420060,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000477,
+   "receipt_id": 10010000477,
+   "amount_gross": {
+    "amount": 3350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3225,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1772498746,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000478,
+   "receipt_id": 10010000478,
+   "amount_gross": {
+    "amount": 5136,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 179,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4957,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1772505599,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000480,
+   "receipt_id": 10010000480,
+   "amount_gross": {
+    "amount": 5150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 179,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4971,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1772760688,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000481,
+   "receipt_id": 10010000481,
+   "amount_gross": {
+    "amount": 6700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 226,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6474,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1773133926,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000483,
+   "receipt_id": 10010000483,
+   "amount_gross": {
+    "amount": 3240,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 122,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1773449389,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000485,
+   "receipt_id": 10010000485,
+   "amount_gross": {
+    "amount": 1710,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 76,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1634,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1774118691,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000487,
+   "receipt_id": 10010000487,
+   "amount_gross": {
+    "amount": 5465,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 188,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5277,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1774333497,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000488,
+   "receipt_id": 10010000488,
+   "amount_gross": {
+    "amount": 4995,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 174,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4821,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1774418303,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000489,
+   "receipt_id": 10010000489,
+   "amount_gross": {
+    "amount": 4708,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 166,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4542,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1774902427,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000490,
+   "receipt_id": 10010000490,
+   "amount_gross": {
+    "amount": 8940,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 293,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8647,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1774944056,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000492,
+   "receipt_id": 10010000492,
+   "amount_gross": {
+    "amount": 2520,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2420,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1775712103,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000493,
+   "receipt_id": 10010000493,
+   "amount_gross": {
+    "amount": 2461,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 98,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2363,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1775956583,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000495,
+   "receipt_id": 10010000495,
+   "amount_gross": {
+    "amount": 5700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 196,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5504,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1776136851,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000498,
+   "receipt_id": 10010000498,
+   "amount_gross": {
+    "amount": 2050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 86,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1964,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1776432916,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000499,
+   "receipt_id": 10010000499,
+   "amount_gross": {
+    "amount": 9650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 314,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9336,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1776656014,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000500,
+   "receipt_id": 10010000500,
+   "amount_gross": {
+    "amount": 3514,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 130,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3384,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1776980913,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000501,
+   "receipt_id": 10010000501,
+   "amount_gross": {
+    "amount": 9850,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 320,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 9530,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1777097011,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000502,
+   "receipt_id": 10010000502,
+   "amount_gross": {
+    "amount": 4000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 145,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3855,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1777246027,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000503,
+   "receipt_id": 10010000503,
+   "amount_gross": {
+    "amount": 6810,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 229,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6581,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1777288598,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000506,
+   "receipt_id": 10010000506,
+   "amount_gross": {
+    "amount": 3220,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3099,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1777725738,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000507,
+   "receipt_id": 10010000507,
+   "amount_gross": {
+    "amount": 3150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 119,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3031,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1777997944,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000508,
+   "receipt_id": 10010000508,
+   "amount_gross": {
+    "amount": 2520,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2420,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1778776949,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000509,
+   "receipt_id": 10010000509,
+   "amount_gross": {
+    "amount": 3780,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 138,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3642,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1778793925,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000510,
+   "receipt_id": 10010000510,
+   "amount_gross": {
+    "amount": 2800,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 109,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2691,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1778801855,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000512,
+   "receipt_id": 10010000512,
+   "amount_gross": {
+    "amount": 4450,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 158,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4292,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1779437888,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000513,
+   "receipt_id": 10010000513,
+   "amount_gross": {
+    "amount": 1177,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 60,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1117,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1779530400,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000514,
+   "receipt_id": 10010000514,
+   "amount_gross": {
+    "amount": 6270,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 213,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6057,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1779595977,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000515,
+   "receipt_id": 10010000515,
+   "amount_gross": {
+    "amount": 3521,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 130,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3391,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1779647355,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000516,
+   "receipt_id": 10010000516,
+   "amount_gross": {
+    "amount": 3750,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 137,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3613,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1779949660,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000518,
+   "receipt_id": 10010000518,
+   "amount_gross": {
+    "amount": 3259,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 122,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3137,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1780285587,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000519,
+   "receipt_id": 10010000519,
+   "amount_gross": {
+    "amount": 2479,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 99,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2380,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1780391893,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000520,
+   "receipt_id": 10010000520,
+   "amount_gross": {
+    "amount": 3553,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 131,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3422,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1780482540,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000523,
+   "receipt_id": 10010000523,
+   "amount_gross": {
+    "amount": 3650,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 134,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3516,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1780706027,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000524,
+   "receipt_id": 10010000524,
+   "amount_gross": {
+    "amount": 5411,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 187,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5224,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1780923409,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000526,
+   "receipt_id": 10010000526,
+   "amount_gross": {
+    "amount": 5050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 176,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4874,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1781383935,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000527,
+   "receipt_id": 10010000527,
+   "amount_gross": {
+    "amount": 6143,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 209,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5934,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1781425710,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000528,
+   "receipt_id": 10010000528,
+   "amount_gross": {
+    "amount": 10440,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 338,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10102,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1781565383,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000530,
+   "receipt_id": 10010000530,
+   "amount_gross": {
+    "amount": 4100,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3952,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1781584309,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000532,
+   "receipt_id": 10010000532,
+   "amount_gross": {
+    "amount": 8635,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 284,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8351,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1781869322,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000533,
+   "receipt_id": 10010000533,
+   "amount_gross": {
+    "amount": 4500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 160,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4340,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1781891501,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000536,
+   "receipt_id": 10010000536,
+   "amount_gross": {
+    "amount": 4194,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4044,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1782653233,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000537,
+   "receipt_id": 10010000537,
+   "amount_gross": {
+    "amount": 3071,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 117,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2954,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1782765276,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000538,
+   "receipt_id": 10010000538,
+   "amount_gross": {
+    "amount": 4995,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 174,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4821,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1783206307,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000540,
+   "receipt_id": 10010000540,
+   "amount_gross": {
+    "amount": 8281,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 273,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 8008,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1785035912,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000541,
+   "receipt_id": 10010000541,
+   "amount_gross": {
+    "amount": 2547,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 101,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2446,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1785111859,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000543,
+   "receipt_id": 10010000543,
+   "amount_gross": {
+    "amount": 3271,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 123,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3148,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1785359675,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000545,
+   "receipt_id": 10010000545,
+   "amount_gross": {
+    "amount": 3850,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 140,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3710,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1785917093,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000547,
+   "receipt_id": 10010000547,
+   "amount_gross": {
+    "amount": 10369,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 336,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10033,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1786061052,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000548,
+   "receipt_id": 10010000548,
+   "amount_gross": {
+    "amount": 5900,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 202,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5698,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1786410059,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000550,
+   "receipt_id": 10010000550,
+   "amount_gross": {
+    "amount": 10980,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 354,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10626,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1786483420,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000551,
+   "receipt_id": 10010000551,
+   "amount_gross": {
+    "amount": 2879,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 111,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2768,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1786680576,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000552,
+   "receipt_id": 10010000552,
+   "amount_gross": {
+    "amount": 3242,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 122,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3120,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1786771582,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000553,
+   "receipt_id": 10010000553,
+   "amount_gross": {
+    "amount": 5000,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 175,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4825,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1787312109,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000554,
+   "receipt_id": 10010000554,
+   "amount_gross": {
+    "amount": 3114,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 118,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2996,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1787338058,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000557,
+   "receipt_id": 10010000557,
+   "amount_gross": {
+    "amount": 4420,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 157,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4263,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1787643587,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000558,
+   "receipt_id": 10010000558,
+   "amount_gross": {
+    "amount": 2950,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 113,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2837,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1788061289,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000559,
+   "receipt_id": 10010000559,
+   "amount_gross": {
+    "amount": 3307,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 124,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3183,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1788217894,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000560,
+   "receipt_id": 10010000560,
+   "amount_gross": {
+    "amount": 5272,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 183,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5089,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1788726004,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000561,
+   "receipt_id": 10010000561,
+   "amount_gross": {
+    "amount": 2700,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 106,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2594,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1788790231,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000562,
+   "receipt_id": 10010000562,
+   "amount_gross": {
+    "amount": 6816,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 229,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6587,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1789458826,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000563,
+   "receipt_id": 10010000563,
+   "amount_gross": {
+    "amount": 5411,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 187,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5224,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1789544107,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000565,
+   "receipt_id": 10010000565,
+   "amount_gross": {
+    "amount": 1125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 58,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1067,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1790000152,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000566,
+   "receipt_id": 10010000566,
+   "amount_gross": {
+    "amount": 4735,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 167,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4568,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1790024660,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000567,
+   "receipt_id": 10010000567,
+   "amount_gross": {
+    "amount": 4622,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 163,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4459,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1790086275,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000568,
+   "receipt_id": 10010000568,
+   "amount_gross": {
+    "amount": 6400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 217,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6183,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1790117986,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000569,
+   "receipt_id": 10010000569,
+   "amount_gross": {
+    "amount": 5248,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 182,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5066,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1790264526,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000571,
+   "receipt_id": 10010000571,
+   "amount_gross": {
+    "amount": 5152,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 179,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4973,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1790591313,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000572,
+   "receipt_id": 10010000572,
+   "amount_gross": {
+    "amount": 6400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 217,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6183,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1790616772,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000575,
+   "receipt_id": 10010000575,
+   "amount_gross": {
+    "amount": 5500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 190,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5310,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1791947903,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000576,
+   "receipt_id": 10010000576,
+   "amount_gross": {
+    "amount": 2855,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 110,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2745,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1792072203,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000577,
+   "receipt_id": 10010000577,
+   "amount_gross": {
+    "amount": 5853,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5653,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1792343500,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000580,
+   "receipt_id": 10010000580,
+   "amount_gross": {
+    "amount": 6837,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 230,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 6607,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1792639714,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000583,
+   "receipt_id": 10010000583,
+   "amount_gross": {
+    "amount": 15836,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 500,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 15336,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1793071324,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000585,
+   "receipt_id": 10010000585,
+   "amount_gross": {
+    "amount": 4050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 146,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3904,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1793224415,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000586,
+   "receipt_id": 10010000586,
+   "amount_gross": {
+    "amount": 2200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 91,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2109,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1793449637,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000587,
+   "receipt_id": 10010000587,
+   "amount_gross": {
+    "amount": 1550,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 71,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 1479,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1793584621,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000588,
+   "receipt_id": 10010000588,
+   "amount_gross": {
+    "amount": 5400,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 187,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5213,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1793595758,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000589,
+   "receipt_id": 10010000589,
+   "amount_gross": {
+    "amount": 3350,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 125,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3225,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1793813905,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000591,
+   "receipt_id": 10010000591,
+   "amount_gross": {
+    "amount": 5822,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 199,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 5623,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1793909507,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000592,
+   "receipt_id": 10010000592,
+   "amount_gross": {
+    "amount": 2404,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 97,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2307,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1794705412,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000593,
+   "receipt_id": 10010000593,
+   "amount_gross": {
+    "amount": 3200,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 121,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 3079,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1794913556,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000596,
+   "receipt_id": 10010000596,
+   "amount_gross": {
+    "amount": 4185,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 150,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4035,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1795336305,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000597,
+   "receipt_id": 10010000597,
+   "amount_gross": {
+    "amount": 5050,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 176,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 4874,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1795413434,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000598,
+   "receipt_id": 10010000598,
+   "amount_gross": {
+    "amount": 2550,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 101,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 2449,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1795717401,
+   "status": "SETTLED"
+  },
+  {
+   "payment_id": 10015000600,
+   "receipt_id": 10010000600,
+   "amount_gross": {
+    "amount": 10337,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_fees": {
+    "amount": 335,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "amount_net": {
+    "amount": 10002,
+    "divisor": 100,
+    "currency_code": "USD"
+   },
+   "create_timestamp": 1795950403,
+   "status": "SETTLED"
+  }
+ ]
+}

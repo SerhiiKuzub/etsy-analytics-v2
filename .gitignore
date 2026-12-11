@@ -5,9 +5,8 @@
 *.save
 *.bak
 *~
-data/
 data/*
-!data/demo/
+!data/synthetic/
 local/
 secrets/
 *.db
